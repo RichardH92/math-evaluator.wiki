@@ -1,10 +1,10 @@
 #####Expression >
-* Expression "+" Expression
-* Expression "-" Expression
-* Expression "*" Expression
-* Expression "-" Expression
 * "(" Expression ")"
 * Term "(" Expression ")"
+* Term "+" Expression
+* Term "-" Expression
+* Term "*" Expression
+* Term "-" Expression
 * Term
 
 #####Term >
