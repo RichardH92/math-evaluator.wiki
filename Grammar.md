@@ -1,11 +1,29 @@
 #####Expression >
+* Add_Expr
+* Sub_Expr
+* Mult_Expr
+* Div_Expr
+* Paren_Expr
+* Term_Expr
+* E
+
+#####Add_Expr >
+* "+" Expression
+
+#####Sub_Expr >
+* "-" Expression
+
+#####Mult_Expr >
+* "*" Expression
+
+#####Div_Expr >
+* "/" Expression
+
+#####Paren_Expr
 * "(" Expression ")"
-* Term "(" Expression ")"
-* Term "+" Expression
-* Term "-" Expression
-* Term "*" Expression
-* Term "-" Expression
-* Term
+
+#####Term_Expr
+* Term Expression
 
 #####Term >
 * Function
