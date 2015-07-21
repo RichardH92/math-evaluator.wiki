@@ -11,7 +11,6 @@
 * Function
 * Factor
 
-
 #####Function >
 * "sin(" Expression ")"
 * "cos(" Expression ")"
@@ -19,17 +18,12 @@
 * "^(" Expression ")"
 * "ln(" Expression ")"
    
-
 #####Factor >
 * Constant
 * Variable
 
-
-
 #####Constant >
 * Number
-
-
 
 #####Variable >
 * String
